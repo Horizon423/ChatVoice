@@ -12,7 +12,7 @@ Real-time voice chat for Android, to use while playing Minecraft or any other ga
 ChatVoice is made for players of **"Minecraft Rust Edition"**, the community name for unofficial Rust rewrites such as Horizon. Java voice chat mods (Forge, Fabric) do not run there, and as far as we know it has no official voice chat. Community voice mods may exist; check their server support.
 
 - It is **not a Minecraft mod** and is not designed as a voice mod for Java Edition players. It is a separate Android app.
-- The backend is still a **Paper (Java server) plugin**, so you need a Paper 26.3 server. It cannot be installed on a Rust-hosted server.
+- The backend is still a **Paper plugin**, so you need a Paper 26.3 server. It cannot be installed on a Rust-hosted server.
 - Not affiliated with or approved by Mojang, Microsoft or the Horizon project.
 
 ## Check before you download the APK
