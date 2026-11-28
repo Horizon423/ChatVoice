@@ -369,4 +369,61 @@ Send screenshots of the app's error, your panel's ports page, `config.yml` and t
 - Echo cancellation depends on the phone; headphones are recommended.
 - The APK is a debug build for testing.
 - Many features have not been tested on many devices or hosts.
+```
+# ChatVoice configuration
+server:
+  # Informational only: what players type into the app.
+  address: "rapidlegends443.mcsh.gg"
+  port: 25565
 
+voice:
+  enabled: true
+  bind-address: "0.0.0.0"
+  # Public UDP port. Must be opened in your firewall / hosting panel.
+  udp-port: 10001
+
+api:
+  enabled: true
+  bind-address: "0.0.0.0"
+  # Public TCP port for HTTPS + WSS. Must be opened too.
+  port: 10001
+
+tls:
+  # false is accepted ONLY when api.bind-address is a loopback address (TLS reverse proxy on the same machine).
+  enabled: true
+  # PEM files relative to plugins/ChatVoice. Leave empty to auto-generate a self-signed certificate.
+  certificate-file: ""
+  key-file: ""
+
+websocket:
+  enabled: true
+  path: "/ws"
+
+database:
+  type: "sqlite"
+  file: "data/chatvoice.db"
+
+connection:
+  auto-start: true
+  # Read by clients from /health.
+  auto-reconnect: true
+  verification: true
+
+audio:
+  codec: "OPUS"
+  sample-rate: 48000
+  channels: 1
+
+security:
+  require-authentication: true
+  encryption: true
+  allow-registration: true
+
+limits:
+  max-groups-per-user: 20
+  max-group-members: 20
+  max-voice-sessions: 100
+
+logging:
+  enabled: true
+```
