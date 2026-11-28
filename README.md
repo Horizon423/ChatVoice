@@ -34,7 +34,7 @@ These are illustrations with example names and an example IP. The look on your p
 ## Full process, step by step
 
 ### Server owner (once)
-1. Get a Paper 26.3 server with Java 25.
+1. Get a Paper 26.3 server with 
 2. Upload `ChatVoice-Plugin.jar` to `plugins/` and start the server.
 3. Add extra ports in the hosting panel.
 4. Put them in `plugins/ChatVoice/config.yml` and restart.
